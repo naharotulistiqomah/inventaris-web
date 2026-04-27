@@ -43,9 +43,9 @@ class RolePermissionSeeder extends Seeder
         );
 
         DB::table('users')->updateOrInsert(
-            ['email' => 'zami123@gmail.com'], // Kriteria pencarian
+            ['email' => 'naharotulistiqomah@gmail.com'], // Kriteria pencarian
             [
-                'name' => 'zami',
+                'name' => 'tika',
                 'password' => bcrypt('11111111'), // Bcrypt password
                 'role_id' => 1, // ID untuk role 'admin'
             ]
